@@ -1,0 +1,27 @@
+{
+  "name": "create-taskdown",
+  "version": "1.0.0",
+  "description": "Create a new Taskdown project with one command",
+  "main": "index.js",
+  "bin": {
+    "create-taskdown": "./index.js"
+  },
+  "keywords": [
+    "taskdown",
+    "task-management",
+    "markdown",
+    "productivity",
+    "create",
+    "generator"
+  ],
+  "author": "Sid Arora",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sidarora28/create-taskdown.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
